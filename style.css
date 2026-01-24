@@ -188,3 +188,11 @@ a {
     margin-bottom: 4px;    /* 每一行名字之間留一點呼吸空間 */
     line-height: 1.4;      /* 行高稍微緊湊一點，比較像清單 */
 }
+
+/* --- 新增：禁用狀態 --- */
+.disabled {
+    pointer-events: none; /* 關鍵：禁止所有滑鼠點擊事件 */
+    opacity: 0.5;         /* 變半透明 */
+    cursor: default;      /* 滑鼠游標變回箭頭 */
+    /* filter: grayscale(100%);  <-- 如果想要變成黑白照，把這行的註解拿掉 */
+}
