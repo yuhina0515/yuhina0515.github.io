@@ -1,0 +1,190 @@
+/* style.css */
+
+/* --- 全域設定 --- */
+body {
+    /* 加入了日文常用字體：游ゴシック (Yu Gothic), ヒラギノ (Hiragino), Meiryo */
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.8; /* 日文閱讀需要稍微高一點的行高 */
+    letter-spacing: 0.05em; /* 字距稍微拉開一點點比較好讀 */
+}
+
+/* 內容容器：讓網頁在電腦上不會太寬，手機上又有邊距 */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    min-height: 100vh;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+/* --- 標題與文字 --- */
+h1 {
+    border-bottom: 2px solid #007bff; /* 萌娘藍 */
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+h2 {
+    border-bottom: 1px solid #a2a9b1; /* Wiki 灰線 */
+    font-size: 1.5rem;
+    margin-top: 30px;
+    padding-bottom: 5px;
+    clear: both; /* 確保標題不會被浮動圖片擋住 */
+}
+
+p {
+    margin-bottom: 15px;
+    text-align: justify; /* 左右對齊 */
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+/* --- 導航按鈕 (返回鍵) --- */
+.nav-bar {
+    margin-bottom: 20px;
+}
+
+.back-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #e9ecef;
+    color: #495057;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.back-btn:hover {
+    background-color: #dee2e6;
+    color: #212529;
+}
+
+/* --- 首頁：角色網格 (Grid) --- */
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+    padding: 10px 0;
+}
+
+.char-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    color: inherit; /* 繼承文字顏色 */
+}
+
+.char-card:active {
+    transform: scale(0.98);
+}
+
+.char-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    background-color: #eee;
+}
+
+.char-name {
+    padding: 10px 10px 5px 10px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.char-desc {
+    font-size: 0.8rem;
+    color: #666;
+    padding: 0 10px 15px 10px;
+    text-align: center;
+}
+
+/* --- 內頁：百科資訊框 (Infobox) --- */
+.infobox {
+    background-color: #f8f9fa;
+    border: 1px solid #a2a9b1;
+    padding: 5px;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.infobox-title {
+    background-color: #b0c4de;
+    text-align: center;
+    font-weight: bold;
+    padding: 5px;
+    margin: -5px -5px 10px -5px;
+}
+
+.infobox img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+
+.infobox table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.infobox td {
+    padding: 4px;
+    vertical-align: top; /* <--- 關鍵！確保標籤「愛称」會停在左上角 */
+}
+
+.infobox-label {
+    font-weight: bold;
+    white-space: nowrap; /* 防止標籤換行 */
+    width: 30%;
+}
+
+/* 電腦版：讓資訊框浮在右邊 */
+@media (min-width: 600px) {
+    .infobox {
+        width: 280px;
+        float: right;
+        margin-left: 20px;
+        margin-top: 0;
+    }
+}
+
+/* --- 頁尾 --- */
+.footer {
+    margin-top: 50px;
+    padding: 30px 0;
+    border-top: 1px solid #ddd;
+    font-size: 0.75rem;
+    color: #999;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+/* --- 新增：資訊框內的列表樣式 (去除黑點) --- */
+.nickname-list {
+    list-style-type: none; /* 移除黑點 */
+    margin: 0;             /* 移除預設外距 */
+    padding: 0;            /* 移除預設內距 */
+}
+
+.nickname-list li {
+    margin-bottom: 4px;    /* 每一行名字之間留一點呼吸空間 */
+    line-height: 1.4;      /* 行高稍微緊湊一點，比較像清單 */
+}
