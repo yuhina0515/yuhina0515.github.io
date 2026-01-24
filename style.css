@@ -36,7 +36,7 @@ h2 {
     font-size: 1.5rem;
     margin-top: 30px;
     padding-bottom: 5px;
-    clear: both; /* 確保標題不會被浮動圖片擋住 */
+    /* clear: both; */ /*此行導致橫式螢幕顯示異常*/
 }
 
 p {
