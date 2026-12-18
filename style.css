@@ -1,198 +1,49 @@
-/* style.css */
-
-/* --- 全域設定 --- */
-body {
-    /* 加入了日文常用字體：游ゴシック (Yu Gothic), ヒラギノ (Hiragino), Meiryo */
-    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
-    background-color: #f0f2f5;
-    margin: 0;
-    padding: 0;
-    color: #333;
-    line-height: 1.8; /* 日文閱讀需要稍微高一點的行高 */
-    letter-spacing: 0.05em; /* 字距稍微拉開一點點比較好讀 */
-}
-
-/* 內容容器：讓網頁在電腦上不會太寬，手機上又有邊距 */
-.container {
-    max-width: 800px;
-    margin: 0 auto;
-    background-color: #fff;
-    min-height: 100vh;
-    padding: 20px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.05);
-}
-
-/* --- 標題與文字 --- */
-h1 {
-    border-bottom: 2px solid #007bff; /* 萌娘藍 */
-    padding-bottom: 10px;
-    margin-bottom: 20px;
-    font-size: 1.8rem;
-    text-align: center;
-}
-
-h2 {
-    border-bottom: 1px solid #a2a9b1; /* Wiki 灰線 */
-    font-size: 1.5rem;
-    margin-top: 30px;
-    padding-bottom: 5px;
-    /* clear: both; */ /*此行導致橫式螢幕顯示異常*/
-}
-
-p {
-    margin-bottom: 15px;
-    text-align: justify; /* 左右對齊 */
-}
-
-a {
-    color: #007bff;
-    text-decoration: none;
-}
-
-/* --- 導航按鈕 (返回鍵) --- */
-.nav-bar {
-    margin-bottom: 20px;
-}
-
-.back-btn {
-    display: inline-block;
-    padding: 8px 16px;
-    background-color: #e9ecef;
-    color: #495057;
-    border-radius: 4px;
-    font-weight: bold;
-    transition: background 0.2s;
-}
-
-.back-btn:hover {
-    background-color: #dee2e6;
-    color: #212529;
-}
-
-/* --- 首頁：角色網格 (Grid) --- */
-.character-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-    gap: 15px;
-    padding: 10px 0;
-}
-
-.char-card {
-    background: white;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    overflow: hidden;
-    transition: transform 0.2s, box-shadow 0.2s;
-    display: flex;
-    flex-direction: column;
-    color: inherit; /* 繼承文字顏色 */
-}
-
-.char-card:active {
-    transform: scale(0.98);
-}
-
-.char-card img {
-    width: 100%;
-    height: 150px;
-    object-fit: cover;
-    background-color: #eee;
-}
-
-.char-name {
-    padding: 10px 10px 5px 10px;
-    font-weight: bold;
-    font-size: 1.1rem;
-    text-align: center;
-}
-
-.char-desc {
-    font-size: 0.8rem;
-    color: #666;
-    padding: 0 10px 15px 10px;
-    text-align: center;
-}
-
-/* --- 內頁：百科資訊框 (Infobox) --- */
-.infobox {
-    background-color: #f8f9fa;
-    border: 1px solid #a2a9b1;
-    padding: 5px;
-    font-size: 0.9rem;
-    margin-bottom: 20px;
-    width: 100%;
-    box-sizing: border-box;
-}
-
-.infobox-title {
-    background-color: #b0c4de;
-    text-align: center;
-    font-weight: bold;
-    padding: 5px;
-    margin: -5px -5px 10px -5px;
-}
-
-.infobox img {
-    width: 100%;
-    height: auto;
-    display: block;
-    margin-bottom: 10px;
-    border: 1px solid #ccc;
-}
-
-.infobox table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-.infobox td {
-    padding: 4px;
-    vertical-align: top; /* <--- 關鍵！確保標籤「愛称」會停在左上角 */
-}
-
-.infobox-label {
-    font-weight: bold;
-    white-space: nowrap; /* 防止標籤換行 */
-    width: 30%;
-}
-
-/* 電腦版：讓資訊框浮在右邊 */
-@media (min-width: 600px) {
-    .infobox {
-        width: 280px;
-        float: right;
-        margin-left: 20px;
-        margin-top: 0;
-    }
-}
-
-/* --- 頁尾 --- */
-.footer {
-    margin-top: 50px;
-    padding: 30px 0;
-    border-top: 1px solid #ddd;
-    font-size: 0.75rem;
-    color: #999;
-    text-align: center;
-    background-color: #f9f9f9;
-}
-
-/* --- 新增：資訊框內的列表樣式 (去除黑點) --- */
-.nickname-list {
-    list-style-type: none; /* 移除黑點 */
-    margin: 0;             /* 移除預設外距 */
-    padding: 0;            /* 移除預設內距 */
-}
-
-.nickname-list li {
-    margin-bottom: 4px;    /* 每一行名字之間留一點呼吸空間 */
-    line-height: 1.4;      /* 行高稍微緊湊一點，比較像清單 */
-}
-
-/* --- 新增：禁用狀態 --- */
-.disabled {
-    pointer-events: none; /* 關鍵：禁止所有滑鼠點擊事件 */
-    opacity: 0.5;         /* 變半透明 */
-    cursor: default;      /* 滑鼠游標變回箭頭 */
-    /* filter: grayscale(100%);  <-- 如果想要變成黑白照，把這行的註解拿掉 */
-}
+:root{--bg:#f6f7f9;--card:#fff;--ink:#14181f;--mute:#5d6673;--line:#e3e6eb;--acc:#0b6bcb;--acc-ink:#fff;--ok:#0f7b4b;--warn:#a15c00;--r:12px}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1116;--card:#171b22;--ink:#e8ecf2;--mute:#9aa4b2;--line:#262c36;--acc:#4c9aff;--acc-ink:#07111f;--ok:#4cc38a;--warn:#e0a24a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{font-weight:700;letter-spacing:.04em;color:var(--ink);text-decoration:none}
+.brand span{font-weight:400;color:var(--mute);margin-left:.6em;letter-spacing:0}
+nav a{color:var(--mute);text-decoration:none;margin-left:20px;font-size:.95rem}
+nav a:hover{color:var(--ink)}
+.hero{padding:56px 0 24px}
+.hero h1{font-size:clamp(1.7rem,4vw,2.4rem);margin:0 0 .3em;line-height:1.2}
+.hero p{margin:0;color:var(--mute);max-width:42em}
+section{padding:28px 0}
+.head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px}
+h2{font-size:1.25rem;margin:0}
+input[type=search]{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;width:min(260px,100%)}
+input[type=search]:focus{outline:2px solid var(--acc);outline-offset:1px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px}
+.card h3{margin:0;font-size:1.05rem}
+.card p{margin:0;color:var(--mute);font-size:.92rem;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.75rem;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
+.tag.ok{color:var(--ok);border-color:currentColor}
+.tag.warn{color:var(--warn);border-color:currentColor}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.btn{display:inline-block;font:inherit;font-size:.9rem;font-weight:600;background:var(--acc);color:var(--acc-ink);border:0;border-radius:9px;padding:7px 14px;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--acc);border:1px solid var(--line)}
+.hash{font:.72rem/1.4 ui-monospace,Menlo,Consolas,monospace;color:var(--mute);word-break:break-all;cursor:pointer}
+.hash:hover{color:var(--ink)}
+.list{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.item{display:grid;grid-template-columns:1fr auto;gap:6px 16px;padding:14px 16px;border-top:1px solid var(--line)}
+.item:first-child{border-top:0}
+.item .t{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-weight:600}
+.item .s{color:var(--mute);font-size:.85rem}
+.item .a{grid-row:span 2;align-self:center;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.more{display:block;width:100%;padding:12px;border:0;border-top:1px solid var(--line);background:transparent;color:var(--acc);font:inherit;cursor:pointer}
+.note{color:var(--mute);font-size:.88rem;margin:14px 0 0}
+.prose p{color:var(--mute)}
+pre{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow:auto;font-size:.85rem}
+.empty{padding:28px;text-align:center;color:var(--mute)}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:28px 20px 48px;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line);margin-top:24px}
+@media (max-width:560px){nav a{margin-left:12px}.item{grid-template-columns:1fr}.item .a{grid-row:auto;justify-content:flex-start}}
+.grid>*,.item>*,.row>*{min-width:0}
+.item .s,.card p,.hero p{overflow-wrap:anywhere}

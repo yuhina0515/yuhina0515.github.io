@@ -1,52 +1,65 @@
 <!DOCTYPE html>
-<html lang="ja"> <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HOMO Web</title> <link rel="stylesheet" href="style.css">
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRMS 模組與下載</title>
+<meta name="description" content="IRMS 智慧復健監測系統的 App、韌體與擴充模組下載。">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="./">IRMS<span>模組與下載</span></a>
+    <nav>
+      <a href="#modules">模組</a>
+      <a href="#app">App</a>
+      <a href="#firmware">韌體</a>
+      <a href="#verify">驗證</a>
+    </nav>
+  </div>
+</header>
 
-<div class="container">
-    <h1>下北沢大百科</h1>
-    <p style="text-align: center; font-size: 0.9rem; color: #666;">
-        聖地・下北沢に降り立つ全ての巡礼者へ。<br>
-    </p>
+<main class="wrap">
+  <section class="hero">
+    <h1>IRMS 智慧復健監測系統</h1>
+    <p>App、感測器韌體與擴充模組的官方下載。所有檔案附 SHA-256，可自行驗證。</p>
+  </section>
 
-    <div class="character-grid">
-        
-        <a href="yajuu.html" class="char-card">
-            <img src="images/yajuu.jpg" alt="野獣先輩" onerror="this.onerror=null; this.src='images/default.jpg'">
-            <div class="char-name">野獣先輩</div>
-            <div class="char-desc">学生、王道を往く</div>
-            <div class="char-desc" style="color: red; font-size: 0.8em;">データ作成中</div>
-        </a>
-
-        <a href="#" class="char-card disabled">
-            <img src="images/mur.jpg" alt="MUR" onerror="this.onerror=null; this.src='images/default.jpg'">
-            <div class="char-name">MUR</div>
-            <div class="char-desc">空手部、智将</div>
-            <div class="char-desc" style="color: red; font-size: 0.8em;">データ作成が保留中です。</div>
-        </a>
-
-        <a href="#" class="char-card disabled">
-            <img src="images/kmr.jpg" alt="KMR" onerror="this.onerror=null; this.src='images/default.jpg'">
-            <div class="char-name">KMR</div>
-            <div class="char-desc">空手部、被害担当</div>
-            <div class="char-desc" style="color: red; font-size: 0.8em;">データ作成が保留中です。</div>
-        </a>
-
-        <a href="#" class="char-card disabled">
-            <img src="images/tono.jpg" alt="遠野" onerror="this.onerror=null; this.src='images/default.jpg'">
-            <div class="char-name">遠野</div>
-            <div class="char-desc" style="color: red; font-size: 0.8em;">データ作成が保留中です。</div>
-        </a>
-
+  <section id="modules">
+    <div class="head">
+      <h2>擴充模組</h2>
+      <input id="q" type="search" placeholder="搜尋模組" aria-label="搜尋模組">
     </div>
+    <div id="module-grid" class="grid" aria-live="polite"></div>
+    <p class="note">模組由 IRMS App 內的模組頁自動安裝；這裡的下載供手動檢視與備份。</p>
+  </section>
 
-    <div class="footer">
-        © 2026 yuhina0515
+  <section id="app">
+    <div class="head"><h2>IRMS App</h2></div>
+    <div id="app-list" class="list"></div>
+  </section>
+
+  <section id="firmware">
+    <div class="head"><h2>感測器韌體</h2></div>
+    <div id="fw-list" class="list"></div>
+  </section>
+
+  <section id="verify">
+    <div class="head"><h2>如何驗證檔案</h2></div>
+    <div class="prose">
+      <p>每個檔案旁都有 SHA-256。下載後可用下列指令比對：</p>
+      <pre><code>Windows PowerShell:  Get-FileHash .\檔名 -Algorithm SHA256
+macOS / Linux:       shasum -a 256 檔名</code></pre>
+      <p>輸出必須與頁面上的值完全相同；不同就不要安裝。</p>
     </div>
-</div>
+  </section>
+</main>
 
+<footer class="wrap foot">
+  <span id="gen"></span>
+  <span>檔案由 hina-server 提供 · 原始碼不公開</span>
+</footer>
+<script src="app.js"></script>
 </body>
 </html>
