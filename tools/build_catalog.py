@@ -6,13 +6,15 @@ download channel. Run: python tools/build_catalog.py   (stdlib only)
 """
 import json, os, urllib.request
 
-BASE = "https://hina-tw.ddns.net/irms-updates"
+BASE = "https://yuhina.dpdns.org/irms-updates"
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "catalog.json")
 PLATFORM = {".exe": "Windows", ".apk": "Android", ".bin": "韌體"}
 
 
 def get(path):
-    with urllib.request.urlopen(f"{BASE}/{path}", timeout=60) as r:
+    # Cloudflare in front of the mirror rejects urllib's default User-Agent with 403.
+    req = urllib.request.Request(f"{BASE}/{path}", headers={"User-Agent": "irms-site-builder/1"})
+    with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)
 
 

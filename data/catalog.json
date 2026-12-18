@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18 12:10 UTC",
- "base": "https://hina-tw.ddns.net/irms-updates",
+ "generated": "2026-12-18 12:30 UTC",
+ "base": "https://yuhina.dpdns.org/irms-updates",
  "modules": [
   {
    "id": "angle-range",
@@ -11,7 +11,7 @@
    "minApp": null,
    "release": "v2026.11.22",
    "file": "angle-range-1.0.0.js",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Modules/releases/download/v2026.11.22/angle-range-1.0.0.js",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.11.22/angle-range-1.0.0.js",
    "size": 11586,
    "sha256": "1bee0f68b5685c45aee9bb23f01932882ac8ae24b9e20b07067c9ce65c6c4529"
   },
@@ -24,7 +24,7 @@
    "minApp": "1.2.0-beta.16",
    "release": "v2026.11.22",
    "file": "live-share-1.0.1.js",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Modules/releases/download/v2026.11.22/live-share-1.0.1.js",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.11.22/live-share-1.0.1.js",
    "size": 19181,
    "sha256": "2aacef36ea9263dd0f130420235fb1c10b162257ff57edccc7ef34ee0db05221"
   },
@@ -37,7 +37,7 @@
    "minApp": null,
    "release": "v2026.11.22",
    "file": "session-tips-1.0.0.js",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Modules/releases/download/v2026.11.22/session-tips-1.0.0.js",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.11.22/session-tips-1.0.0.js",
    "size": 657,
    "sha256": "d42eb6d1cecace3b2282f9eb4436ed593f0479999ad6915a45db99604d9b561a"
   },
@@ -50,7 +50,7 @@
    "minApp": "1.3.0-beta.14",
    "release": "v2026.11.22",
    "file": "session-tips-1.0.0-tips.json",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Modules/releases/download/v2026.11.22/session-tips-1.0.0-tips.json",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.11.22/session-tips-1.0.0-tips.json",
    "size": 393,
    "sha256": "1a3034c58942db1b4949085b4c1a3cad8f4235b2b1e836f6567350f77ee101fc"
   }
@@ -62,13 +62,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.21_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.21/IRMS_1.3.0-beta.21_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.21/IRMS_1.3.0-beta.21_x64-setup.exe",
    "size": 7110418,
    "sha256": "b068fb9a8ea1c2851c084ce454ba4845ccf0cd81a555e6c8eb704c76c4287a59",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.21_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.21/IRMS_1.3.0-beta.21_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.21/IRMS_1.3.0-beta.21_x64-setup.exe.sha256"
     }
    ]
   },
@@ -78,13 +78,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.20_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.20/IRMS_1.3.0-beta.20_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.20/IRMS_1.3.0-beta.20_x64-setup.exe",
    "size": 7110598,
    "sha256": "3d2319867e72c0c26ff586a87eea8d3e6b309ffac779ed362d5a5ccf2d5f0d1d",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.20_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.20/IRMS_1.3.0-beta.20_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.20/IRMS_1.3.0-beta.20_x64-setup.exe.sha256"
     }
    ]
   },
@@ -94,13 +94,13 @@
    "prerelease": true,
    "platform": "Android",
    "file": "IRMS_Android_1.3.0-beta.20.apk",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/android-v1.3.0-beta.20/IRMS_Android_1.3.0-beta.20.apk",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/android-v1.3.0-beta.20/IRMS_Android_1.3.0-beta.20.apk",
    "size": 49018805,
    "sha256": "34b78f8f050118aabdf5d88da47ca48ee86c716e8eaa681a28fb922095f6d93f",
    "extra": [
     {
      "name": "IRMS_Android_1.3.0-beta.20.apk.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/android-v1.3.0-beta.20/IRMS_Android_1.3.0-beta.20.apk.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/android-v1.3.0-beta.20/IRMS_Android_1.3.0-beta.20.apk.sha256"
     }
    ]
   },
@@ -110,13 +110,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.19_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.19/IRMS_1.3.0-beta.19_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.19/IRMS_1.3.0-beta.19_x64-setup.exe",
    "size": 7076413,
    "sha256": "459e8d59a3a404b710b6e7419c76c36bd67cc7f711c185789d4d23912bc95f15",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.19_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.19/IRMS_1.3.0-beta.19_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.19/IRMS_1.3.0-beta.19_x64-setup.exe.sha256"
     }
    ]
   },
@@ -126,13 +126,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.18_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.18/IRMS_1.3.0-beta.18_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.18/IRMS_1.3.0-beta.18_x64-setup.exe",
    "size": 7068302,
    "sha256": "4bf9e5b661d184cbee38b64607fa195eb295df4677c3a3cf444386385a7b5b16",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.18_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.18/IRMS_1.3.0-beta.18_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.18/IRMS_1.3.0-beta.18_x64-setup.exe.sha256"
     }
    ]
   },
@@ -142,13 +142,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.17_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.17/IRMS_1.3.0-beta.17_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.17/IRMS_1.3.0-beta.17_x64-setup.exe",
    "size": 7060049,
    "sha256": "bcfa732354aeaa1fa400f118c637c46ebb3ee1d49fdafa1731e03253419ecc81",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.17_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.17/IRMS_1.3.0-beta.17_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.17/IRMS_1.3.0-beta.17_x64-setup.exe.sha256"
     }
    ]
   },
@@ -158,13 +158,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.16_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.16/IRMS_1.3.0-beta.16_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.16/IRMS_1.3.0-beta.16_x64-setup.exe",
    "size": 6992232,
    "sha256": "74e0aef42ebffcbc1a791d501f97e80ac83679a87870aec6ea7ee2dcf069e7e2",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.16_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.16/IRMS_1.3.0-beta.16_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.16/IRMS_1.3.0-beta.16_x64-setup.exe.sha256"
     }
    ]
   },
@@ -174,13 +174,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.15_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.15/IRMS_1.3.0-beta.15_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.15/IRMS_1.3.0-beta.15_x64-setup.exe",
    "size": 6984780,
    "sha256": "541429a5e197fbba08d50955a4af249d65df52915b8a03da4ef0ef46c33c6c98",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.15_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.15/IRMS_1.3.0-beta.15_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.15/IRMS_1.3.0-beta.15_x64-setup.exe.sha256"
     }
    ]
   },
@@ -190,13 +190,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.14_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.14/IRMS_1.3.0-beta.14_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.14/IRMS_1.3.0-beta.14_x64-setup.exe",
    "size": 6978959,
    "sha256": "8f010a86306439270e1eb4caed3f38a3edacad42aa2b80605915220f65464d36",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.14_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.14/IRMS_1.3.0-beta.14_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.14/IRMS_1.3.0-beta.14_x64-setup.exe.sha256"
     }
    ]
   },
@@ -206,13 +206,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.13_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.13/IRMS_1.3.0-beta.13_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.13/IRMS_1.3.0-beta.13_x64-setup.exe",
    "size": 6911061,
    "sha256": "19e7ab1d7d386f1aad46b809f8b42404a1621969ccc61cec705422d564d4071f",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.13_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.13/IRMS_1.3.0-beta.13_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.13/IRMS_1.3.0-beta.13_x64-setup.exe.sha256"
     }
    ]
   },
@@ -222,13 +222,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.9_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.9/IRMS_1.3.0-beta.9_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.9/IRMS_1.3.0-beta.9_x64-setup.exe",
    "size": 6781189,
    "sha256": "f7822820cf3a87aea0263cfc639fc1708844b9c4ca5b996a3ec012cec7115cbd",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.9_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.9/IRMS_1.3.0-beta.9_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.9/IRMS_1.3.0-beta.9_x64-setup.exe.sha256"
     }
    ]
   },
@@ -238,13 +238,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.8_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.8/IRMS_1.3.0-beta.8_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.8/IRMS_1.3.0-beta.8_x64-setup.exe",
    "size": 6735198,
    "sha256": "a47b4e6b42c140b4ba8af80b06ec1227c4479f82ed548d833804707b1ed9a6fb",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.8_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.8/IRMS_1.3.0-beta.8_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.8/IRMS_1.3.0-beta.8_x64-setup.exe.sha256"
     }
    ]
   },
@@ -254,13 +254,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.7_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.7/IRMS_1.3.0-beta.7_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.7/IRMS_1.3.0-beta.7_x64-setup.exe",
    "size": 6726471,
    "sha256": "c36f091fc8bcd6f6da277f25eba47a41a963add0ff1f07283cadb2c1caab18b0",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.7_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.7/IRMS_1.3.0-beta.7_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.7/IRMS_1.3.0-beta.7_x64-setup.exe.sha256"
     }
    ]
   },
@@ -270,13 +270,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.12_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.12/IRMS_1.3.0-beta.12_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.12/IRMS_1.3.0-beta.12_x64-setup.exe",
    "size": 6864397,
    "sha256": "2412b77374d050d4aba061389a5f61ad9d1bc8ee608291a14d5fb934e7cb0440",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.12_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.12/IRMS_1.3.0-beta.12_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.12/IRMS_1.3.0-beta.12_x64-setup.exe.sha256"
     }
    ]
   },
@@ -286,13 +286,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.11_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.11/IRMS_1.3.0-beta.11_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.11/IRMS_1.3.0-beta.11_x64-setup.exe",
    "size": 6822682,
    "sha256": "a0ca6834db15101e3b45057ddee011996515588d4578d9e745e5042b85fc3af8",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.11_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.11/IRMS_1.3.0-beta.11_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.11/IRMS_1.3.0-beta.11_x64-setup.exe.sha256"
     }
    ]
   },
@@ -302,13 +302,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.10_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.10/IRMS_1.3.0-beta.10_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.10/IRMS_1.3.0-beta.10_x64-setup.exe",
    "size": 6818302,
    "sha256": "f93f9f5411f1e4492cf270b41a863f5f98552761ba858561fc6b1edb3dad3db4",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.10_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.10/IRMS_1.3.0-beta.10_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.10/IRMS_1.3.0-beta.10_x64-setup.exe.sha256"
     }
    ]
   },
@@ -318,13 +318,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.6_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.6/IRMS_1.3.0-beta.6_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.6/IRMS_1.3.0-beta.6_x64-setup.exe",
    "size": 6727880,
    "sha256": "5ad5b5f6405a3b3d08399b61f74c5a7c3467ecc8dfbbbdd66e6b84df50e7e10e",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.6_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.6/IRMS_1.3.0-beta.6_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.6/IRMS_1.3.0-beta.6_x64-setup.exe.sha256"
     }
    ]
   },
@@ -334,13 +334,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.5_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.5/IRMS_1.3.0-beta.5_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.5/IRMS_1.3.0-beta.5_x64-setup.exe",
    "size": 6715321,
    "sha256": "25936fb5d40014c32ea352b26deca133ad4faef5c7581fc57a61bb1356b5a953",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.5_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.5/IRMS_1.3.0-beta.5_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.5/IRMS_1.3.0-beta.5_x64-setup.exe.sha256"
     }
    ]
   },
@@ -350,13 +350,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.4_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.4/IRMS_1.3.0-beta.4_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.4/IRMS_1.3.0-beta.4_x64-setup.exe",
    "size": 6695060,
    "sha256": "2ea59022af962ffb8656bf39e3899884fbac8bca6b3c81fb28b1b0078367d3e4",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.4_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.4/IRMS_1.3.0-beta.4_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.4/IRMS_1.3.0-beta.4_x64-setup.exe.sha256"
     }
    ]
   },
@@ -366,13 +366,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.3_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.3/IRMS_1.3.0-beta.3_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.3/IRMS_1.3.0-beta.3_x64-setup.exe",
    "size": 5936790,
    "sha256": "4511c7129c476e8177a968ec0ac65830a921969d377fb53d907a5af31c92d269",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.3_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.3/IRMS_1.3.0-beta.3_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.3/IRMS_1.3.0-beta.3_x64-setup.exe.sha256"
     }
    ]
   },
@@ -382,13 +382,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.2_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.2/IRMS_1.3.0-beta.2_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.2/IRMS_1.3.0-beta.2_x64-setup.exe",
    "size": 5915836,
    "sha256": "cda96f512227d9963f720fd27fda000f30ec1f4716dd30e88932f0ecdddacef5",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.2_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.2/IRMS_1.3.0-beta.2_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.2/IRMS_1.3.0-beta.2_x64-setup.exe.sha256"
     }
    ]
   },
@@ -398,13 +398,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS_1.3.0-beta.1_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.1/IRMS_1.3.0-beta.1_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.1/IRMS_1.3.0-beta.1_x64-setup.exe",
    "size": 5661967,
    "sha256": "d69baa229bb309493088ab9bf9a6cc6f285129c09e1f7415a6e2b3d329ef3fa9",
    "extra": [
     {
      "name": "IRMS_1.3.0-beta.1_x64-setup.exe.sha256",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.3.0-beta.1/IRMS_1.3.0-beta.1_x64-setup.exe.sha256"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.1/IRMS_1.3.0-beta.1_x64-setup.exe.sha256"
     }
    ]
   },
@@ -414,17 +414,17 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS.Dashboard_1.2.0-beta.25_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.25/IRMS.Dashboard_1.2.0-beta.25_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.25/IRMS.Dashboard_1.2.0-beta.25_x64-setup.exe",
    "size": 3970000,
    "sha256": "69b73d06bbdd7feaf8b31382013ee6fd56f21dd5bba3e95c94a1a74303ec64f7",
    "extra": [
     {
      "name": "IRMS.Dashboard_1.2.0-beta.25_x64-setup.exe.sig",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.25/IRMS.Dashboard_1.2.0-beta.25_x64-setup.exe.sig"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.25/IRMS.Dashboard_1.2.0-beta.25_x64-setup.exe.sig"
     },
     {
      "name": "IRMS_1.2.0-beta.25_android_arm64.apk",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.25/IRMS_1.2.0-beta.25_android_arm64.apk"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.25/IRMS_1.2.0-beta.25_android_arm64.apk"
     }
    ]
   },
@@ -434,17 +434,17 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS.Dashboard_1.2.0-beta.24_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.24/IRMS.Dashboard_1.2.0-beta.24_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.24/IRMS.Dashboard_1.2.0-beta.24_x64-setup.exe",
    "size": 3961477,
    "sha256": "9e44df43468d486c7f266193024d0c7345c01a60b7dc36b5747d908bdb633cc5",
    "extra": [
     {
      "name": "IRMS.Dashboard_1.2.0-beta.24_x64-setup.exe.sig",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.24/IRMS.Dashboard_1.2.0-beta.24_x64-setup.exe.sig"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.24/IRMS.Dashboard_1.2.0-beta.24_x64-setup.exe.sig"
     },
     {
      "name": "IRMS_1.2.0-beta.24_android_arm64.apk",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.24/IRMS_1.2.0-beta.24_android_arm64.apk"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.24/IRMS_1.2.0-beta.24_android_arm64.apk"
     }
    ]
   },
@@ -454,17 +454,17 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS.Dashboard_1.2.0-beta.23_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.23/IRMS.Dashboard_1.2.0-beta.23_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.23/IRMS.Dashboard_1.2.0-beta.23_x64-setup.exe",
    "size": 3955859,
    "sha256": "681531bd9da3fcb5004b51bc9920421645c6928041e5713d22b501e0c5729c54",
    "extra": [
     {
      "name": "IRMS.Dashboard_1.2.0-beta.23_x64-setup.exe.sig",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.23/IRMS.Dashboard_1.2.0-beta.23_x64-setup.exe.sig"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.23/IRMS.Dashboard_1.2.0-beta.23_x64-setup.exe.sig"
     },
     {
      "name": "IRMS_1.2.0-beta.23_android_arm64.apk",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.23/IRMS_1.2.0-beta.23_android_arm64.apk"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.23/IRMS_1.2.0-beta.23_android_arm64.apk"
     }
    ]
   },
@@ -474,17 +474,17 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS.Dashboard_1.2.0-beta.22_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.22/IRMS.Dashboard_1.2.0-beta.22_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.22/IRMS.Dashboard_1.2.0-beta.22_x64-setup.exe",
    "size": 3950581,
    "sha256": "512777d7e467946f14554c41b012d47ab8c1b7cd11c3317e94abae61e1674de6",
    "extra": [
     {
      "name": "IRMS.Dashboard_1.2.0-beta.22_x64-setup.exe.sig",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.22/IRMS.Dashboard_1.2.0-beta.22_x64-setup.exe.sig"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.22/IRMS.Dashboard_1.2.0-beta.22_x64-setup.exe.sig"
     },
     {
      "name": "IRMS_1.2.0-beta.22_android_arm64.apk",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.22/IRMS_1.2.0-beta.22_android_arm64.apk"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.22/IRMS_1.2.0-beta.22_android_arm64.apk"
     }
    ]
   },
@@ -494,17 +494,17 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS.Dashboard_1.2.0-beta.21_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.21/IRMS.Dashboard_1.2.0-beta.21_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.21/IRMS.Dashboard_1.2.0-beta.21_x64-setup.exe",
    "size": 3950575,
    "sha256": "f808b4c38055aeed2dbd00a2cb2ee0472ccdbfb963c3df4d0f302dc030955e0d",
    "extra": [
     {
      "name": "IRMS.Dashboard_1.2.0-beta.21_x64-setup.exe.sig",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.21/IRMS.Dashboard_1.2.0-beta.21_x64-setup.exe.sig"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.21/IRMS.Dashboard_1.2.0-beta.21_x64-setup.exe.sig"
     },
     {
      "name": "IRMS_1.2.0-beta.21_android_arm64.apk",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.21/IRMS_1.2.0-beta.21_android_arm64.apk"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.21/IRMS_1.2.0-beta.21_android_arm64.apk"
     }
    ]
   },
@@ -514,13 +514,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS.Dashboard_1.2.0-beta.20_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.20/IRMS.Dashboard_1.2.0-beta.20_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.20/IRMS.Dashboard_1.2.0-beta.20_x64-setup.exe",
    "size": 3948868,
    "sha256": "5871f30f8a2473393fa5fde75fd21bc02c4538f8bcc7cd91b00d9c89e888dd6a",
    "extra": [
     {
      "name": "IRMS.Dashboard_1.2.0-beta.20_x64-setup.exe.sig",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.20/IRMS.Dashboard_1.2.0-beta.20_x64-setup.exe.sig"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.20/IRMS.Dashboard_1.2.0-beta.20_x64-setup.exe.sig"
     }
    ]
   },
@@ -530,13 +530,13 @@
    "prerelease": true,
    "platform": "Windows",
    "file": "IRMS.Dashboard_1.2.0-beta.19_x64-setup.exe",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.19/IRMS.Dashboard_1.2.0-beta.19_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.19/IRMS.Dashboard_1.2.0-beta.19_x64-setup.exe",
    "size": 3942832,
    "sha256": "9e5760f7bc2ce9a45ffdef057c825046f1d7ab72f402885c86ee2a8069c77f36",
    "extra": [
     {
      "name": "IRMS.Dashboard_1.2.0-beta.19_x64-setup.exe.sig",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS/releases/download/v1.2.0-beta.19/IRMS.Dashboard_1.2.0-beta.19_x64-setup.exe.sig"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.19/IRMS.Dashboard_1.2.0-beta.19_x64-setup.exe.sig"
     }
    ]
   }
@@ -548,17 +548,17 @@
    "prerelease": true,
    "platform": "韌體",
    "file": "IRMS_Sensor.bin",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.4/IRMS_Sensor.bin",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.4/IRMS_Sensor.bin",
    "size": 1179536,
    "sha256": "95e99313a0ba1da851947b3c17f466d89fef8ab35ca9b15f0cfbb5e93f704ac6",
    "extra": [
     {
      "name": "manifest.json",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.4/manifest.json"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.4/manifest.json"
     },
     {
      "name": "manifest.json.sig",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.4/manifest.json.sig"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.4/manifest.json.sig"
     }
    ]
   },
@@ -568,17 +568,17 @@
    "prerelease": true,
    "platform": "韌體",
    "file": "IRMS_Sensor.bin",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.3/IRMS_Sensor.bin",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.3/IRMS_Sensor.bin",
    "size": 1178560,
    "sha256": "dc35627de27cfa77fa0fafd1c436f4ec45e6db89c6631c019f85eacb6328088e",
    "extra": [
     {
      "name": "manifest.json",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.3/manifest.json"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.3/manifest.json"
     },
     {
      "name": "manifest.json.sig",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.3/manifest.json.sig"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.3/manifest.json.sig"
     }
    ]
   },
@@ -588,17 +588,17 @@
    "prerelease": true,
    "platform": "韌體",
    "file": "IRMS_Sensor.bin",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.2/IRMS_Sensor.bin",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.2/IRMS_Sensor.bin",
    "size": 1177536,
    "sha256": "978f42df2b0434cbff374e3478a34fdfd417608f95956eea6522a40c53a3dee8",
    "extra": [
     {
      "name": "manifest.json",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.2/manifest.json"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.2/manifest.json"
     },
     {
      "name": "manifest.json.sig",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.2/manifest.json.sig"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.2/manifest.json.sig"
     }
    ]
   },
@@ -608,17 +608,17 @@
    "prerelease": true,
    "platform": "韌體",
    "file": "IRMS_Sensor.bin",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.1/IRMS_Sensor.bin",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.1/IRMS_Sensor.bin",
    "size": 1176752,
    "sha256": "77f2676b9fc6558f1e251e7c10f1ed58c5f97dafeff669a490b318672f41afa5",
    "extra": [
     {
      "name": "manifest.json",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.1/manifest.json"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.1/manifest.json"
     },
     {
      "name": "manifest.json.sig",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.1/manifest.json.sig"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.1/manifest.json.sig"
     }
    ]
   },
@@ -628,17 +628,17 @@
    "prerelease": false,
    "platform": "韌體",
    "file": "IRMS_Sensor.bin",
-   "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.0/IRMS_Sensor.bin",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.0/IRMS_Sensor.bin",
    "size": 1176752,
    "sha256": "224683d48047a347f09937a53f16245f01094d7157937fed903d42a1ace341c8",
    "extra": [
     {
      "name": "manifest.json",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.0/manifest.json"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.0/manifest.json"
     },
     {
      "name": "manifest.json.sig",
-     "url": "https://hina-tw.ddns.net/irms-updates/IRMS-Firmware/releases/download/v1.0.0/manifest.json.sig"
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.0/manifest.json.sig"
     }
    ]
   }
