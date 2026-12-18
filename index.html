@@ -3,37 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IRMS 模組與下載</title>
-<meta name="description" content="IRMS 智慧復健監測系統的 App、韌體與擴充模組下載。">
+<title>IRMS 智慧復健監測系統</title>
+<meta name="description" content="IRMS：穿戴式感測器搭配即時監測 App，協助記錄與練習膝關節復健動作。提供 App、韌體與模組下載。">
+<meta property="og:title" content="IRMS 智慧復健監測系統">
+<meta property="og:description" content="穿戴式感測 × 即時監測 App，協助記錄與練習膝關節復健動作。">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="./">IRMS<span>模組與下載</span></a>
+    <a class="brand" href="./">IRMS<span>智慧復健監測系統</span></a>
     <nav>
-      <a href="#modules">模組</a>
-      <a href="#app">App</a>
-      <a href="#firmware">韌體</a>
-      <a href="#verify">驗證</a>
+      <a href="#intro">介紹</a>
+      <a href="#how">運作方式</a>
+      <a href="#download">下載</a>
+      <a href="#notes">注意事項</a>
     </nav>
   </div>
 </header>
 
 <main class="wrap">
   <section class="hero">
-    <h1>IRMS 智慧復健監測系統</h1>
-    <p>App、感測器韌體與擴充模組的官方下載。所有檔案附 SHA-256，可自行驗證。</p>
+    <p class="eyebrow">Intelligent Rehabilitation Monitoring System</p>
+    <h1>看得見的復健，<br>從每一次彎曲開始。</h1>
+    <p class="lead">IRMS 用穿戴在膝關節兩側的感測器，把每次動作的角度即時送到你的電腦或手機。練習時看得到、做完後找得到，讓復健的進度有跡可循。</p>
+    <div class="cta">
+      <a id="cta-win" class="btn big" href="#app">下載 Windows 版</a>
+      <a id="cta-and" class="btn big ghost" href="#app" hidden>下載 Android 版</a>
+      <a class="btn big ghost" href="#how">了解運作方式</a>
+    </div>
+    <p id="cta-note" class="note"></p>
   </section>
 
-  <section id="modules">
-    <div class="head">
-      <h2>擴充模組</h2>
-      <input id="q" type="search" placeholder="搜尋模組" aria-label="搜尋模組">
+  <section id="intro">
+    <div class="head"><h2>IRMS 是什麼</h2></div>
+    <div class="grid three">
+      <article class="card feat">
+        <div class="ico" aria-hidden="true">1</div>
+        <h3>穿戴感測器</h3>
+        <p>慣性感測器分別配戴在關節上下兩側，量測大腿、小腿與膝關節的活動角度，並透過藍牙傳送。</p>
+      </article>
+      <article class="card feat">
+        <div class="ico" aria-hidden="true">2</div>
+        <h3>即時監測 App</h3>
+        <p>即時顯示角度與動作，依設定的復健動作判斷是否到位，並讓感測器上的燈號與蜂鳴器同步回饋。</p>
+      </article>
+      <article class="card feat">
+        <div class="ico" aria-hidden="true">3</div>
+        <h3>紀錄與匯出</h3>
+        <p>每次練習的歷程存在你自己的裝置上，可回頭檢視變化，也能匯出成 CSV 另做整理。</p>
+      </article>
     </div>
-    <div id="module-grid" class="grid" aria-live="polite"></div>
-    <p class="note">模組由 IRMS App 內的模組頁自動安裝；這裡的下載供手動檢視與備份。</p>
   </section>
+
+  <section id="how">
+    <div class="head"><h2>運作方式</h2></div>
+    <div class="flow" role="img" aria-label="感測器經由藍牙把角度傳到 App，App 再把回饋送回感測器">
+      <div class="node"><b>感測器</b><span>配戴於膝關節兩側</span></div>
+      <div class="link"><span>藍牙 BLE</span><i></i></div>
+      <div class="node"><b>IRMS App</b><span>顯示、判定、記錄</span></div>
+      <div class="link"><span>燈號・蜂鳴器</span><i class="back"></i></div>
+      <div class="node"><b>你</b><span>即時得到回饋</span></div>
+    </div>
+    <ol class="steps">
+      <li><b>配戴</b><span>把感測器固定在膝關節上下兩側。</span></li>
+      <li><b>校正</b><span>依 App 指引完成校正，讓角度對應到你的身體。</span></li>
+      <li><b>練習</b><span>做指定的復健動作，App 即時顯示並給出回饋。</span></li>
+      <li><b>回顧</b><span>在紀錄頁檢視歷程，需要時匯出 CSV。</span></li>
+    </ol>
+    <p class="note">功能可以用「模組」擴充，例如即時分享與角度範圍測量。模組不需要重新安裝 App 就能更新，每個模組都經過簽章驗證。</p>
+  </section>
+
+  <div id="download" class="band">
+    <h2 class="big-h">下載</h2>
+    <p class="note">目前所有版本都是測試版（beta）。每個檔案都附 SHA-256 可自行驗證。</p>
+  </div>
 
   <section id="app">
     <div class="head"><h2>IRMS App</h2></div>
@@ -43,22 +87,40 @@
   <section id="firmware">
     <div class="head"><h2>感測器韌體</h2></div>
     <div id="fw-list" class="list"></div>
+    <p class="note">韌體可由 App 在連線且沒有進行練習時透過藍牙安裝；這裡的下載供手動刷寫與備份。</p>
+  </section>
+
+  <section id="modules">
+    <div class="head">
+      <h2>擴充模組</h2>
+      <input id="q" type="search" placeholder="搜尋模組" aria-label="搜尋模組">
+    </div>
+    <div id="module-grid" class="grid" aria-live="polite"></div>
+    <p class="note">模組由 App 內的模組頁自動安裝；這裡的下載供手動檢視與備份。</p>
   </section>
 
   <section id="verify">
     <div class="head"><h2>如何驗證檔案</h2></div>
     <div class="prose">
-      <p>每個檔案旁都有 SHA-256。下載後可用下列指令比對：</p>
+      <p>下載後比對 SHA-256，輸出必須與頁面上的值完全相同；不同就不要安裝。</p>
       <pre><code>Windows PowerShell:  Get-FileHash .\檔名 -Algorithm SHA256
 macOS / Linux:       shasum -a 256 檔名</code></pre>
-      <p>輸出必須與頁面上的值完全相同；不同就不要安裝。</p>
     </div>
+  </section>
+
+  <section id="notes">
+    <div class="head"><h2>注意事項</h2></div>
+    <ul class="plain">
+      <li>IRMS 是學生專題成果，不是經過認證的醫療器材，不提供診斷或治療建議；復健內容請依醫師或物理治療師的指示進行。</li>
+      <li>目前為測試版，介面與功能仍會調整；遇到問題請先回到上一個版本。</li>
+      <li>原始碼不公開，著作權與相關權利均保留。</li>
+    </ul>
   </section>
 </main>
 
 <footer class="wrap foot">
   <span id="gen"></span>
-  <span>檔案由 hina-server 提供 · 原始碼不公開</span>
+  <span>© IRMS 專題團隊 · 檔案由 hina-server 提供</span>
 </footer>
 <script src="app.js"></script>
 </body>

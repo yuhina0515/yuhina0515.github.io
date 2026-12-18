@@ -16,6 +16,14 @@
   catch { $("#module-grid").replaceChildren(el("div", "empty", "資料載入失敗，請稍後再試。")); return; }
   $("#gen").textContent = "資料更新：" + cat.generated;
 
+
+  // Hero download buttons: newest Windows build and newest Android build
+  const latest = (plat) => cat.app.find((r) => r.platform === plat);
+  const win = latest("Windows"), and = latest("Android");
+  if (win) { const a = $("#cta-win"); a.href = win.url; a.textContent = "下載 Windows 版 " + win.tag.replace(/^v/, "v"); }
+  if (and) { const a = $("#cta-and"); a.href = and.url; a.hidden = false; a.textContent = "下載 Android 版 " + and.tag.replace(/^android-/, ""); }
+  if (win) $("#cta-note").textContent = `最新測試版 ${win.tag}（${win.date}）· ${fmt(win.size)} · 檔案附 SHA-256 可驗證`;
+
   // Modules
   const grid = $("#module-grid");
   function renderModules(q) {
