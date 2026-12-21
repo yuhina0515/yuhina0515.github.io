@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 07:43 UTC",
+ "generated": "2026-12-21 16:35 UTC",
  "base": "https://yuhina.dpdns.org/irms-updates",
  "modules": [
   {
@@ -695,6 +695,116 @@
     {
      "name": "manifest.json.sig",
      "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.0/manifest.json.sig"
+    }
+   ]
+  }
+ ],
+ "moduleReleases": [
+  {
+   "tag": "v2026.11.22",
+   "date": "2026-11-22",
+   "prerelease": false,
+   "platform": "模組包",
+   "file": "index.json",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.11.22/index.json",
+   "size": 1970,
+   "sha256": "f58556ca8ebf510d8015ab15816d05a48b1a80281e675b9f2d62b8adc13e79b7",
+   "summary": "角度範圍測量 1.0.0、即時分享 1.0.1、訓練小提醒 1.0.0、使用提示 1.0.0（原生）",
+   "extra": [
+    {
+     "name": "angle-range-1.0.0.js",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.11.22/angle-range-1.0.0.js"
+    },
+    {
+     "name": "index.json.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.11.22/index.json.sig"
+    },
+    {
+     "name": "live-share-1.0.1.js",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.11.22/live-share-1.0.1.js"
+    },
+    {
+     "name": "session-tips-1.0.0-tips.json",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.11.22/session-tips-1.0.0-tips.json"
+    },
+    {
+     "name": "session-tips-1.0.0.js",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.11.22/session-tips-1.0.0.js"
+    }
+   ]
+  },
+  {
+   "tag": "v2026.09.29",
+   "date": "2026-09-30",
+   "prerelease": false,
+   "platform": "模組包",
+   "file": "index.json",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.09.29/index.json",
+   "size": 1281,
+   "sha256": "78865ad46bf2af0e5b541dd02f0161bc1fcbc2d669cb66043f7fc689b11b5e46",
+   "summary": "角度範圍測量 1.0.0、即時分享 1.0.1、訓練小提醒 1.0.0",
+   "extra": [
+    {
+     "name": "angle-range-1.0.0.js",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.09.29/angle-range-1.0.0.js"
+    },
+    {
+     "name": "index.json.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.09.29/index.json.sig"
+    },
+    {
+     "name": "live-share-1.0.1.js",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.09.29/live-share-1.0.1.js"
+    },
+    {
+     "name": "session-tips-1.0.0.js",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.09.29/session-tips-1.0.0.js"
+    }
+   ]
+  },
+  {
+   "tag": "v2026.09.27",
+   "date": "2026-09-30",
+   "prerelease": false,
+   "platform": "模組包",
+   "file": "index.json",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.09.27/index.json",
+   "size": 858,
+   "sha256": "b467d1b38ff1564506e2b6dc4c247b576519547e18e8f9cdf087d9129c4258d4",
+   "summary": "即時分享 1.0.0、訓練小提醒 1.0.0",
+   "extra": [
+    {
+     "name": "index.json.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.09.27/index.json.sig"
+    },
+    {
+     "name": "live-share-1.0.0.js",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.09.27/live-share-1.0.0.js"
+    },
+    {
+     "name": "session-tips-1.0.0.js",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.09.27/session-tips-1.0.0.js"
+    }
+   ]
+  },
+  {
+   "tag": "v2026.09.25",
+   "date": "2026-09-30",
+   "prerelease": false,
+   "platform": "模組包",
+   "file": "index.json",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.09.25/index.json",
+   "size": 420,
+   "sha256": "6d387de3f1496860be0929be36cd38c1e8d878b9dcb5e4e369de294d53e621ab",
+   "summary": "訓練小提醒 1.0.0",
+   "extra": [
+    {
+     "name": "index.json.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.09.25/index.json.sig"
+    },
+    {
+     "name": "session-tips-1.0.0.js",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Modules/releases/download/v2026.09.25/session-tips-1.0.0.js"
     }
    ]
   }

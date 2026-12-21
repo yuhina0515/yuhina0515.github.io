@@ -47,7 +47,7 @@
   renderModules("");
   $("#q").addEventListener("input", (e) => renderModules(e.target.value));
 
-  // Releases (App / firmware): newest first, first few shown
+  // Releases (App / firmware / module bundles): newest first, every version listed
   function renderReleases(box, items, shown) {
     const build = (all) => {
       box.replaceChildren(...items.slice(0, all ? items.length : shown).map((r) => {
@@ -55,11 +55,14 @@
         const t = el("div", "t");
         t.append(el("span", null, r.tag), tag(r.platform));
         t.append(tag(r.prerelease ? "測試版" : "正式版", r.prerelease ? "warn" : "ok"));
-        const sub = el("div", "s", `${r.date} · ${r.file} · ${fmt(r.size)}`);
+        const sub = el("div", "s", `${r.date} · ${r.summary || r.file} · ${fmt(r.size)}`);
         const left = el("div"); left.append(t, sub, hash(r.sha256));
         const act = el("div", "a");
         const a = el("a", "btn", "下載"); a.href = r.url; a.download = r.file; act.append(a);
-        for (const x of r.extra) { const g = el("a", "btn ghost", x.name.split(".").pop().toUpperCase()); g.href = x.url; g.title = x.name; act.append(g); }
+        // Module bundles carry many files: list them under the text so the row keeps its width
+        const files = r.summary ? el("div", "files") : act;
+        for (const x of r.extra) { const g = el("a", "btn ghost", r.summary ? x.name : x.name.split(".").pop().toUpperCase()); g.href = x.url; g.title = x.name; files.append(g); }
+        if (r.summary) left.append(files);
         row.append(left, act);
         return row;
       }));
@@ -72,6 +75,7 @@
     if (!items.length) box.replaceChildren(el("div", "empty", "目前沒有可下載的版本"));
     else build(false);
   }
-  renderReleases($("#app-list"), cat.app, 6);
-  renderReleases($("#fw-list"), cat.firmware, 6);
+  renderReleases($("#app-list"), cat.app, Infinity);
+  renderReleases($("#fw-list"), cat.firmware, Infinity);
+  renderReleases($("#mod-list"), cat.moduleReleases || [], Infinity);
 })();

@@ -63,10 +63,32 @@ def modules():
     return out
 
 
+def module_releases():
+    """Every IRMS-Modules release (newest first), each with the module versions it shipped."""
+    out = []
+    for rel in get("IRMS-Modules/releases.json"):
+        tag = rel["tag_name"]
+        files = {a["name"]: a for a in rel["assets"]}
+        if "index.json" not in files:
+            continue
+        idx = get(f"IRMS-Modules/releases/download/{tag}/index.json")
+        names = [f"{m['name']} {m['version']}" for m in idx["modules"]]
+        names += [f"{m['name']} {m['version']}（原生）" for m in idx.get("native", [])]
+        main = files["index.json"]
+        out.append({
+            "tag": tag, "date": rel["published_at"][:10], "prerelease": rel["prerelease"],
+            "platform": "模組包", "file": "index.json", "url": url("IRMS-Modules", tag, "index.json"),
+            "size": main["size"], "sha256": main["sha256"], "summary": "、".join(names),
+            "extra": [{"name": n, "url": url("IRMS-Modules", tag, n)} for n in files if n != "index.json"],
+        })
+    return out
+
+
 if __name__ == "__main__":
     from datetime import datetime, timezone
     cat = {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "base": BASE,
-           "modules": modules(), "app": releases("IRMS"), "firmware": releases("IRMS-Firmware")}
+           "modules": modules(), "app": releases("IRMS"), "firmware": releases("IRMS-Firmware"),
+           "moduleReleases": module_releases()}
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(cat, f, ensure_ascii=False, indent=1)
     print({k: len(v) for k, v in cat.items() if isinstance(v, list)})
