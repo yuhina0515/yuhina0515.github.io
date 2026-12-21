@@ -63,6 +63,14 @@ def modules():
     return out
 
 
+def app_releases():
+    """IRMS plus the frozen IRMS-archive (v1.0.0 to v1.2.0-beta.18); a tag in both comes from IRMS."""
+    cur = releases("IRMS")
+    seen = {r["tag"] for r in cur}
+    old = [r for r in releases("IRMS-archive") if r["tag"] not in seen]
+    return sorted(cur + old, key=lambda r: r["date"], reverse=True)
+
+
 def module_releases():
     """Every IRMS-Modules release (newest first), each with the module versions it shipped."""
     out = []
@@ -87,7 +95,7 @@ def module_releases():
 if __name__ == "__main__":
     from datetime import datetime, timezone
     cat = {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "base": BASE,
-           "modules": modules(), "app": releases("IRMS"), "firmware": releases("IRMS-Firmware"),
+           "modules": modules(), "app": app_releases(), "firmware": releases("IRMS-Firmware"),
            "moduleReleases": module_releases()}
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(cat, f, ensure_ascii=False, indent=1)

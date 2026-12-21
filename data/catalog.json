@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 16:35 UTC",
+ "generated": "2026-12-21 16:51 UTC",
  "base": "https://yuhina.dpdns.org/irms-updates",
  "modules": [
   {
@@ -555,6 +555,460 @@
      "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.2.0-beta.19/IRMS.Dashboard_1.2.0-beta.19_x64-setup.exe.sig"
     }
    ]
+  },
+  {
+   "tag": "v1.2.0-beta.18",
+   "date": "2026-09-29",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.18_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.18/IRMS.Dashboard_1.2.0-beta.18_x64-setup.exe",
+   "size": 3927510,
+   "sha256": "dabc1f246002a26975b5cd6ba9efbbe9d310fb52c4a5de31b99916a4738f3d33",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.18_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.18/IRMS.Dashboard_1.2.0-beta.18_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.17",
+   "date": "2026-09-29",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.17_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.17/IRMS.Dashboard_1.2.0-beta.17_x64-setup.exe",
+   "size": 3923326,
+   "sha256": "9eb7c5f7b5ea9ac96e9904d46fcb76d804a946ccccd6aec8abdea28d3308f7c3",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.17_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.17/IRMS.Dashboard_1.2.0-beta.17_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.16",
+   "date": "2026-09-27",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.16_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.16/IRMS.Dashboard_1.2.0-beta.16_x64-setup.exe",
+   "size": 3921510,
+   "sha256": "9c6e3af8ce6e05063b5d51ea3c06f116b4e9094536846a160a795fe76855da51",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.16_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.16/IRMS.Dashboard_1.2.0-beta.16_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.15",
+   "date": "2026-09-27",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.15_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.15/IRMS.Dashboard_1.2.0-beta.15_x64-setup.exe",
+   "size": 3909028,
+   "sha256": "3afc78eb7dac19fcab794556e9d277985e2d154c5f065c960f31c0daab7e70ba",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.15_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.15/IRMS.Dashboard_1.2.0-beta.15_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.14",
+   "date": "2026-09-26",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.14_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.14/IRMS.Dashboard_1.2.0-beta.14_x64-setup.exe",
+   "size": 3906952,
+   "sha256": "d40bf4804de9aaaddeca7e9c40ed6db96345b2ae3b8a8b174245640f8e2dd526",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.14_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.14/IRMS.Dashboard_1.2.0-beta.14_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.13",
+   "date": "2026-09-25",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.13_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.13/IRMS.Dashboard_1.2.0-beta.13_x64-setup.exe",
+   "size": 3907158,
+   "sha256": "c39c6a33690a644ca89ff731b6597b72604d9d6cceb33d21bd0a1b262366f7cb",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.13_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.13/IRMS.Dashboard_1.2.0-beta.13_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.12",
+   "date": "2026-09-25",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.12_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.12/IRMS.Dashboard_1.2.0-beta.12_x64-setup.exe",
+   "size": 3856735,
+   "sha256": "80e7cb3ceb68879577df83dd1ddbebb479ffaba866bcac6973b2f39747f94350",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.12_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.12/IRMS.Dashboard_1.2.0-beta.12_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.11",
+   "date": "2026-09-24",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.11_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.11/IRMS.Dashboard_1.2.0-beta.11_x64-setup.exe",
+   "size": 3859463,
+   "sha256": "0d9800feb3754bca9fd657a1710829d81958f44311a46653e1d30ea6ebed739e",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.11_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.11/IRMS.Dashboard_1.2.0-beta.11_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.9",
+   "date": "2026-09-15",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.9_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.9/IRMS.Dashboard_1.2.0-beta.9_x64-setup.exe",
+   "size": 3837926,
+   "sha256": "df5c29a9d9ce890aca57377877becbb77c1b85a25bad191a62d9d6bf6ea395f9",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.9_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.9/IRMS.Dashboard_1.2.0-beta.9_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.8",
+   "date": "2026-09-15",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.8_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.8/IRMS.Dashboard_1.2.0-beta.8_x64-setup.exe",
+   "size": 3839705,
+   "sha256": "8718038e444978e3548073fa5fdf15cded950885ad7df64a49c55bc2dd610ecb",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.8_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.8/IRMS.Dashboard_1.2.0-beta.8_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.7",
+   "date": "2026-09-15",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.7_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.7/IRMS.Dashboard_1.2.0-beta.7_x64-setup.exe",
+   "size": 3837864,
+   "sha256": "b0c27813bbcded85651072fc61d8df5557f8442b2e08048e2c8741249043566b",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.7_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.7/IRMS.Dashboard_1.2.0-beta.7_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.6",
+   "date": "2026-09-15",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.6_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.6/IRMS.Dashboard_1.2.0-beta.6_x64-setup.exe",
+   "size": 3830272,
+   "sha256": "1de1004e2542e32a43f1a1eb99c04c2d6e63b8ba6f9b1df3b28cab51a59fef7d",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.6_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.6/IRMS.Dashboard_1.2.0-beta.6_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.10",
+   "date": "2026-09-15",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.10_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.10/IRMS.Dashboard_1.2.0-beta.10_x64-setup.exe",
+   "size": 3839330,
+   "sha256": "b0a921c06e58fb8e04a76f322f53ea13bbd1dbd5dfa1aac1ec13561d1b7f9e05",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.10_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.10/IRMS.Dashboard_1.2.0-beta.10_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.5",
+   "date": "2026-09-13",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.5_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.5/IRMS.Dashboard_1.2.0-beta.5_x64-setup.exe",
+   "size": 3762095,
+   "sha256": "68873706c5209ee60c58100c5bffcd175aea814d787554649bc81225feddabd1",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.5_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.5/IRMS.Dashboard_1.2.0-beta.5_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.4",
+   "date": "2026-09-13",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.4_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.4/IRMS.Dashboard_1.2.0-beta.4_x64-setup.exe",
+   "size": 3759569,
+   "sha256": "2ce3ab20bcf441e5489eedde0718427e1b8b83e203a2beba647bae5f93dc5cfa",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.4_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.4/IRMS.Dashboard_1.2.0-beta.4_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.3",
+   "date": "2026-09-11",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.3_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.3/IRMS.Dashboard_1.2.0-beta.3_x64-setup.exe",
+   "size": 3760214,
+   "sha256": "cf5a3c1cdd367262d3a478a8e3334359ec01f67f60479317d3ef9e41fe569eb8",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.3_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.3/IRMS.Dashboard_1.2.0-beta.3_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.2",
+   "date": "2026-09-10",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.2_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.2/IRMS.Dashboard_1.2.0-beta.2_x64-setup.exe",
+   "size": 3761940,
+   "sha256": "3d1826adc1ef7bcb89c56ab0dcc0429a3c35c70abcd068e45dd6da3c20b78170",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.2_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.2/IRMS.Dashboard_1.2.0-beta.2_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.2.0-beta.1",
+   "date": "2026-09-10",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard_1.2.0-beta.1_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.1/IRMS.Dashboard_1.2.0-beta.1_x64-setup.exe",
+   "size": 3757518,
+   "sha256": "4c8b58b2ddc75d34225662efad843675789c3fb814dbf592f39f9c189b90f979",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard_1.2.0-beta.1_x64-setup.exe.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.2.0-beta.1/IRMS.Dashboard_1.2.0-beta.1_x64-setup.exe.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.1.0-beta.4",
+   "date": "2026-09-08",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS-Dashboard-Setup-1.1.0-beta.4.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.1.0-beta.4/IRMS-Dashboard-Setup-1.1.0-beta.4.exe",
+   "size": 89523648,
+   "sha256": "cd9ba3bf981f913de76e8517cf98a3825ee774ccd6ac251ea13380240c1985fb",
+   "extra": [
+    {
+     "name": "IRMS-Dashboard-Setup-1.1.0-beta.4.exe.blockmap",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.1.0-beta.4/IRMS-Dashboard-Setup-1.1.0-beta.4.exe.blockmap"
+    },
+    {
+     "name": "latest.yml",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.1.0-beta.4/latest.yml"
+    }
+   ]
+  },
+  {
+   "tag": "v1.1.0-beta.3",
+   "date": "2026-09-07",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS-Dashboard-Setup-1.1.0-beta.3.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.1.0-beta.3/IRMS-Dashboard-Setup-1.1.0-beta.3.exe",
+   "size": 89521177,
+   "sha256": "8f86358b63a9945344e086124791ba90a739eae6e92a727f78ba3b635a63d266",
+   "extra": [
+    {
+     "name": "IRMS-Dashboard-Setup-1.1.0-beta.3.exe.blockmap",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.1.0-beta.3/IRMS-Dashboard-Setup-1.1.0-beta.3.exe.blockmap"
+    },
+    {
+     "name": "latest.yml",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.1.0-beta.3/latest.yml"
+    }
+   ]
+  },
+  {
+   "tag": "v1.1.0-beta.2",
+   "date": "2026-09-06",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS-Dashboard-Setup-1.1.0-beta.2.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.1.0-beta.2/IRMS-Dashboard-Setup-1.1.0-beta.2.exe",
+   "size": 89518995,
+   "sha256": "1ca03b492c3af0622f17f7e1d44431a939b80d03e335f3ea3d98ebcc82a3209d",
+   "extra": [
+    {
+     "name": "IRMS-Dashboard-Setup-1.1.0-beta.2.exe.blockmap",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.1.0-beta.2/IRMS-Dashboard-Setup-1.1.0-beta.2.exe.blockmap"
+    },
+    {
+     "name": "latest.yml",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.1.0-beta.2/latest.yml"
+    }
+   ]
+  },
+  {
+   "tag": "v1.1.0-beta.1",
+   "date": "2026-09-04",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS-Dashboard-Setup-1.1.0-beta.1.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.1.0-beta.1/IRMS-Dashboard-Setup-1.1.0-beta.1.exe",
+   "size": 89511798,
+   "sha256": "ea7f55fcf3da838c0cbabb4344a7644d7a561a571231c3be09935e877bacb5de",
+   "extra": [
+    {
+     "name": "IRMS-Dashboard-Setup-1.1.0-beta.1.exe.blockmap",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.1.0-beta.1/IRMS-Dashboard-Setup-1.1.0-beta.1.exe.blockmap"
+    },
+    {
+     "name": "latest.yml",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.1.0-beta.1/latest.yml"
+    }
+   ]
+  },
+  {
+   "tag": "v1.0.5",
+   "date": "2026-09-01",
+   "prerelease": false,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard.Setup.1.0.5.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.0.5/IRMS.Dashboard.Setup.1.0.5.exe",
+   "size": 88897042,
+   "sha256": "4551cc4a34931ad1f59b1bbade066e32a6aeb8309ea497456faf508df09bfee1",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard.Setup.1.0.5.exe.blockmap",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.0.5/IRMS.Dashboard.Setup.1.0.5.exe.blockmap"
+    }
+   ]
+  },
+  {
+   "tag": "v1.0.4",
+   "date": "2026-08-28",
+   "prerelease": false,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard.Setup.1.0.4.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.0.4/IRMS.Dashboard.Setup.1.0.4.exe",
+   "size": 88895734,
+   "sha256": "746d2a5435e0b7f4415e3b8f0b70c92a90d6df5bb43a8bfde0b7c9a0593ffb94",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard.Setup.1.0.4.exe.blockmap",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.0.4/IRMS.Dashboard.Setup.1.0.4.exe.blockmap"
+    }
+   ]
+  },
+  {
+   "tag": "v1.0.3",
+   "date": "2026-08-28",
+   "prerelease": false,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard.Setup.1.0.3.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.0.3/IRMS.Dashboard.Setup.1.0.3.exe",
+   "size": 88895465,
+   "sha256": "35e760f0849cc8bb468a68470d866532609a8ae325fc8737ba5ae3fe0a34f26e",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard.Setup.1.0.3.exe.blockmap",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.0.3/IRMS.Dashboard.Setup.1.0.3.exe.blockmap"
+    }
+   ]
+  },
+  {
+   "tag": "v1.0.2",
+   "date": "2026-08-28",
+   "prerelease": false,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard.Setup.1.0.2.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.0.2/IRMS.Dashboard.Setup.1.0.2.exe",
+   "size": 88895275,
+   "sha256": "01d667985c5334bca6bd5de3db56a0a406a93e07fabb26a5befe0ce6ec85e040",
+   "extra": [
+    {
+     "name": "IRMS.Dashboard.Setup.1.0.2.exe.blockmap",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.0.2/IRMS.Dashboard.Setup.1.0.2.exe.blockmap"
+    }
+   ]
+  },
+  {
+   "tag": "v1.0.1",
+   "date": "2026-07-14",
+   "prerelease": false,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard.Setup.1.0.1.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.0.1/IRMS.Dashboard.Setup.1.0.1.exe",
+   "size": 87472903,
+   "sha256": "3eeb73dad793a2f8d1c67790c7e44af8550089c3f4b85da6504e4875f2a218f1",
+   "extra": []
+  },
+  {
+   "tag": "v1.0.0",
+   "date": "2026-07-14",
+   "prerelease": false,
+   "platform": "Windows",
+   "file": "IRMS.Dashboard.Setup.1.0.0.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-archive/releases/download/v1.0.0/IRMS.Dashboard.Setup.1.0.0.exe",
+   "size": 87202762,
+   "sha256": "17552c4f50303206333fb95538f6785df49b3681579967619a149ba833312f31",
+   "extra": []
   }
  ],
  "firmware": [
