@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 12:30 UTC",
+ "generated": "2026-12-21 07:43 UTC",
  "base": "https://yuhina.dpdns.org/irms-updates",
  "modules": [
   {
@@ -56,6 +56,22 @@
   }
  ],
  "app": [
+  {
+   "tag": "v1.3.0-beta.22",
+   "date": "2026-12-19",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS_1.3.0-beta.22_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.22/IRMS_1.3.0-beta.22_x64-setup.exe",
+   "size": 7111487,
+   "sha256": "9f3968aeae056575e20380b6888c2b03fd6fdaf517e4c3991b4af925cd778897",
+   "extra": [
+    {
+     "name": "IRMS_1.3.0-beta.22_x64-setup.exe.sha256",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.22/IRMS_1.3.0-beta.22_x64-setup.exe.sha256"
+    }
+   ]
+  },
   {
    "tag": "v1.3.0-beta.21",
    "date": "2026-12-11",
@@ -542,6 +558,46 @@
   }
  ],
  "firmware": [
+  {
+   "tag": "v1.0.1-beta.6",
+   "date": "2026-12-21",
+   "prerelease": true,
+   "platform": "韌體",
+   "file": "IRMS_Sensor.bin",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.6/IRMS_Sensor.bin",
+   "size": 1181152,
+   "sha256": "2b22c1da26f721b752d60673e96cffec8fa93125aa9ac727ac263de58929b9d1",
+   "extra": [
+    {
+     "name": "manifest.json",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.6/manifest.json"
+    },
+    {
+     "name": "manifest.json.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.6/manifest.json.sig"
+    }
+   ]
+  },
+  {
+   "tag": "v1.0.1-beta.5",
+   "date": "2026-12-21",
+   "prerelease": true,
+   "platform": "韌體",
+   "file": "IRMS_Sensor.bin",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.5/IRMS_Sensor.bin",
+   "size": 1180752,
+   "sha256": "13e4625e6c8769e09cf0c3b1ab25ff843eefc737f529fc9d8291baf90258ae62",
+   "extra": [
+    {
+     "name": "manifest.json",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.5/manifest.json"
+    },
+    {
+     "name": "manifest.json.sig",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.5/manifest.json.sig"
+    }
+   ]
+  },
   {
    "tag": "v1.0.1-beta.4",
    "date": "2026-11-29",
