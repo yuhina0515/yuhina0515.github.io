@@ -77,5 +77,9 @@
   }
   renderReleases($("#app-list"), cat.app, Infinity);
   renderReleases($("#fw-list"), cat.firmware, Infinity);
+  if (cat.blank) {
+    renderReleases($("#blank-list"), [{ ...cat.blank, platform: "空板用", prerelease: cat.blank.tag.includes("-"), extra: [] }], 1);
+    $("#blank").hidden = false;
+  }
   renderReleases($("#mod-list"), cat.moduleReleases || [], Infinity);
 })();

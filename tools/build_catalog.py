@@ -9,6 +9,8 @@ import json, os, urllib.request
 BASE = "https://yuhina.dpdns.org/irms-updates"
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "catalog.json")
 PLATFORM = {".exe": "Windows", ".apk": "Android", ".bin": "韌體"}
+# Complete flash image (bootloader + partitions + app) for a blank ESP32, written at 0x0.
+FULL_IMAGE = "_full_0x0.bin"
 
 
 def get(path):
@@ -29,10 +31,10 @@ def releases(repo):
         if tag == "beta-latest":  # rolling pointer, not a version
             continue
         files = {a["name"]: a for a in rel["assets"]}
-        main = next((a for a in rel["assets"] if os.path.splitext(a["name"])[1] in PLATFORM), None)
+        main = next((a for a in rel["assets"] if os.path.splitext(a["name"])[1] in PLATFORM and not a["name"].endswith(FULL_IMAGE)), None)
         if not main:
             continue
-        extra = [{"name": n, "url": url(repo, tag, n)} for n in files if n != main["name"] and n != "latest.json"]
+        extra = [{"name": n, "url": url(repo, tag, n)} for n in files if n != main["name"] and n != "latest.json" and not n.endswith(FULL_IMAGE)]
         out.append({
             "tag": tag, "date": rel["published_at"][:10], "prerelease": rel["prerelease"],
             "platform": PLATFORM[os.path.splitext(main["name"])[1]],
@@ -40,6 +42,17 @@ def releases(repo):
             "size": main["size"], "sha256": main["sha256"], "extra": extra,
         })
     return out
+
+
+def blank_image():
+    """Newest firmware release that ships a full image; the app updates the board from there."""
+    for rel in get("IRMS-Firmware/releases.json"):
+        for a in rel["assets"]:
+            if a["name"].endswith(FULL_IMAGE):
+                tag = rel["tag_name"]
+                return {"tag": tag, "date": rel["published_at"][:10], "file": a["name"],
+                        "url": url("IRMS-Firmware", tag, a["name"]), "size": a["size"], "sha256": a["sha256"]}
+    return None
 
 
 def modules():
@@ -96,7 +109,7 @@ if __name__ == "__main__":
     from datetime import datetime, timezone
     cat = {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "base": BASE,
            "modules": modules(), "app": app_releases(), "firmware": releases("IRMS-Firmware"),
-           "moduleReleases": module_releases()}
+           "moduleReleases": module_releases(), "blank": blank_image()}
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(cat, f, ensure_ascii=False, indent=1)
     print({k: len(v) for k, v in cat.items() if isinstance(v, list)})

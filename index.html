@@ -87,7 +87,19 @@
   <section id="firmware">
     <div class="head"><h2>感測器韌體</h2></div>
     <div id="fw-list" class="list"></div>
-    <p class="note">韌體可由 App 在連線且沒有進行練習時透過藍牙安裝；這裡的下載供手動刷寫與備份。</p>
+    <p class="note">韌體可由 App 在連線且沒有進行練習時透過藍牙安裝；這裡的下載供手動刷寫與備份。上面的 IRMS_Sensor.bin 只有主程式，全新的空板請用下面的完整映像檔。</p>
+
+    <div id="blank" hidden>
+      <div class="head sub"><h3>空板燒錄</h3></div>
+      <div id="blank-list" class="list"></div>
+      <ol class="plain">
+        <li>用 Chrome 或 Edge 開啟 <a href="https://espressif.github.io/esptool-js/" target="_blank" rel="noopener">ESP Tool</a>，用可傳資料的 USB 線接上開發板。</li>
+        <li>WebUSB (CH340) 不要勾選。Baudrate 選 460800，按 Connect，晶片須顯示為 ESP32（S3、C3 不適用）。</li>
+        <li>Flash Address 改成 <b>0x0</b>，選擇下載的完整映像檔，按 Program。</li>
+        <li>完成後按板上的 EN 鍵重開，用 IRMS App 連線並校正。之後的更新由 App 處理。</li>
+      </ol>
+      <p class="note">燒錄完整映像會清除板子上原有的設定。</p>
+    </div>
   </section>
 
   <section id="modules">

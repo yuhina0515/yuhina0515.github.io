@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 06:00 UTC",
+ "generated": "2026-12-30 08:56 UTC",
  "base": "https://yuhina.dpdns.org/irms-updates",
  "modules": [
   {
@@ -1278,5 +1278,13 @@
     }
    ]
   }
- ]
+ ],
+ "blank": {
+  "tag": "v1.0.1-beta.6",
+  "date": "2026-12-21",
+  "file": "IRMS_Sensor_full_0x0.bin",
+  "url": "https://yuhina.dpdns.org/irms-updates/IRMS-Firmware/releases/download/v1.0.1-beta.6/IRMS_Sensor_full_0x0.bin",
+  "size": 1246688,
+  "sha256": "60d63c5389ca4870ce9c55a40528f661f8e58014139d4952a578a48bd8c43d92"
+ }
 }
