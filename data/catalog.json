@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 01:25 UTC",
+ "generated": "2026-12-31 03:11 UTC",
  "base": "https://yuhina.dpdns.org/irms-updates",
  "modules": [
   {
@@ -56,6 +56,22 @@
   }
  ],
  "app": [
+  {
+   "tag": "v1.3.0-beta.25",
+   "date": "2026-12-31",
+   "prerelease": true,
+   "platform": "Windows",
+   "file": "IRMS_1.3.0-beta.25_x64-setup.exe",
+   "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.25/IRMS_1.3.0-beta.25_x64-setup.exe",
+   "size": 7163646,
+   "sha256": "f569f1f9cc71d37b8932f470a6ca56ba954e6740e136ee8d71a41136ce50ac0c",
+   "extra": [
+    {
+     "name": "IRMS_1.3.0-beta.25_x64-setup.exe.sha256",
+     "url": "https://yuhina.dpdns.org/irms-updates/IRMS/releases/download/v1.3.0-beta.25/IRMS_1.3.0-beta.25_x64-setup.exe.sha256"
+    }
+   ]
+  },
   {
    "tag": "v1.3.0-beta.24",
    "date": "2026-12-31",
